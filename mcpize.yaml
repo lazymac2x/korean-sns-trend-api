@@ -1,0 +1,6 @@
+name: korean-sns-trend-api
+description: "네이버·카카오·인스타 한국 트렌드 키워드 집계·급상승 감지·시간대별 버즈량 분석"
+version: 1
+runtime: typescript
+entry: src/index.js
+mcpPath: /mcp
